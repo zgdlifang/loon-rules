@@ -108,7 +108,7 @@ for gid, gname, color, items in GROUPS:
         filters.append({
             "type":"filter","id":bid,"name":label,"pattern":pattern,
             "tagColor":"#00000000","borderColor":"#00000000","textColor":"#FFFFFF",
-            "tagStyle":"filled","imageURL":BASE_URL + "/" + bid + ".png",
+            "tagStyle":"filled","imageURL":BASE_URL + "/" + bid + ".png?v=2",
             "isEnabled":True,"groupId":gid})
 
 pack = {"groups":groups,"filters":filters}
