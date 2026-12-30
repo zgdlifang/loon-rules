@@ -1,0 +1,37 @@
+name: Generate Yingxia badges
+
+on:
+  push:
+    paths:
+      - "yingxia-badges/generate.py"
+      - ".github/workflows/yingxia-badges.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          pip install pillow
+      - name: Generate badges
+        env:
+          BADGE_BASE_URL: https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges
+        run: python3 yingxia-badges/generate.py
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yingxia-badges/badges yingxia-badges/badges.json yingxia-badges/preview.png
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Generate Yingxia badge pack"
+            git push
+          fi
