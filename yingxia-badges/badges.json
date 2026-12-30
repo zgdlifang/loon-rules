@@ -74,7 +74,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/8k.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/8k.png?v=2",
       "isEnabled": true,
       "groupId": "resolution"
     },
@@ -87,7 +87,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/4k.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/4k.png?v=2",
       "isEnabled": true,
       "groupId": "resolution"
     },
@@ -100,7 +100,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/1080p.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/1080p.png?v=2",
       "isEnabled": true,
       "groupId": "resolution"
     },
@@ -113,7 +113,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/720p.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/720p.png?v=2",
       "isEnabled": true,
       "groupId": "resolution"
     },
@@ -126,7 +126,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/480p.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/480p.png?v=2",
       "isEnabled": true,
       "groupId": "resolution"
     },
@@ -139,7 +139,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dolby-vision.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dolby-vision.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -152,7 +152,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr10plus.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr10plus.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -165,7 +165,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr10.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr10.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -178,7 +178,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr-vivid.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr-vivid.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -191,7 +191,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hlg.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hlg.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -204,7 +204,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdr.png?v=2",
       "isEnabled": true,
       "groupId": "hdr"
     },
@@ -217,7 +217,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/av1.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/av1.png?v=2",
       "isEnabled": true,
       "groupId": "codec"
     },
@@ -230,7 +230,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hevc.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hevc.png?v=2",
       "isEnabled": true,
       "groupId": "codec"
     },
@@ -243,7 +243,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/avc.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/avc.png?v=2",
       "isEnabled": true,
       "groupId": "codec"
     },
@@ -256,7 +256,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/vp9.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/vp9.png?v=2",
       "isEnabled": true,
       "groupId": "codec"
     },
@@ -269,7 +269,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/12bit.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/12bit.png?v=2",
       "isEnabled": true,
       "groupId": "bit-depth"
     },
@@ -282,7 +282,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/10bit.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/10bit.png?v=2",
       "isEnabled": true,
       "groupId": "bit-depth"
     },
@@ -295,7 +295,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/120fps.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/120fps.png?v=2",
       "isEnabled": true,
       "groupId": "frame-rate"
     },
@@ -308,7 +308,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/60fps.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/60fps.png?v=2",
       "isEnabled": true,
       "groupId": "frame-rate"
     },
@@ -321,7 +321,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/atmos.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/atmos.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -334,7 +334,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts-x.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts-x.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -347,7 +347,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts-hd.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts-hd.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -360,7 +360,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/truehd.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/truehd.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -373,7 +373,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dts.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -386,7 +386,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/eac3.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/eac3.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -399,7 +399,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/ac3.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/ac3.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -412,7 +412,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/aac.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/aac.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -425,7 +425,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/flac.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/flac.png?v=2",
       "isEnabled": true,
       "groupId": "audio"
     },
@@ -438,7 +438,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/71.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/71.png?v=2",
       "isEnabled": true,
       "groupId": "channels"
     },
@@ -451,7 +451,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/51.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/51.png?v=2",
       "isEnabled": true,
       "groupId": "channels"
     },
@@ -464,7 +464,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/20.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/20.png?v=2",
       "isEnabled": true,
       "groupId": "channels"
     },
@@ -477,7 +477,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/remux.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/remux.png?v=2",
       "isEnabled": true,
       "groupId": "source"
     },
@@ -490,7 +490,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/bluray.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/bluray.png?v=2",
       "isEnabled": true,
       "groupId": "source"
     },
@@ -503,7 +503,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/web-dl.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/web-dl.png?v=2",
       "isEnabled": true,
       "groupId": "source"
     },
@@ -516,7 +516,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/webrip.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/webrip.png?v=2",
       "isEnabled": true,
       "groupId": "source"
     },
@@ -529,7 +529,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdtv.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/hdtv.png?v=2",
       "isEnabled": true,
       "groupId": "source"
     },
@@ -542,7 +542,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/zh-sub.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/zh-sub.png?v=2",
       "isEnabled": true,
       "groupId": "language"
     },
@@ -555,7 +555,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/mandarin.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/mandarin.png?v=2",
       "isEnabled": true,
       "groupId": "language"
     },
@@ -568,7 +568,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/cantonese.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/cantonese.png?v=2",
       "isEnabled": true,
       "groupId": "language"
     },
@@ -581,7 +581,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "filled",
-      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dual-audio.png",
+      "imageURL": "https://cdn.jsdelivr.net/gh/zgdlifang/loon-rules@main/yingxia-badges/badges/dual-audio.png?v=2",
       "isEnabled": true,
       "groupId": "language"
     }
