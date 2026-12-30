@@ -70,7 +70,19 @@ GROUPS = [
  ]),
 ]
 
-def render(label, accent):
+MATTE = {
+    "resolution": (201, 162, 39),
+    "hdr": (91, 106, 191),
+    "codec": (62, 124, 150),
+    "bit-depth": (138, 95, 168),
+    "frame-rate": (70, 130, 160),
+    "audio": (176, 106, 53),
+    "channels": (168, 138, 31),
+    "source": (46, 125, 79),
+    "language": (84, 110, 168),
+}
+
+def render(label, accent, group_id):
     fs = 96
     font = ImageFont.truetype(FONT, fs)
     tmp = Image.new('RGBA',(10,10)); d = ImageDraw.Draw(tmp)
@@ -80,10 +92,9 @@ def render(label, accent):
     W = tw + pad_x*2
     img = Image.new('RGBA',(W,H),(0,0,0,0))
     d = ImageDraw.Draw(img)
-    bg = (245,197,66,255) if accent else (10,12,16,205)
-    fg = (20,16,0,255) if accent else (255,255,255,255)
-    d.rounded_rectangle([3,3,W-4,H-4], radius=int(H*0.30), fill=bg, outline=(255,255,255,80), width=4)
-    d.text(((W-tw)/2-bbox[0], (H-th)/2-bbox[1]), label, font=font, fill=fg)
+    bg = MATTE[group_id] + (255,)
+    d.rounded_rectangle([0,0,W-1,H-1], radius=int(H*0.28), fill=bg)
+    d.text(((W-tw)/2-bbox[0], (H-th)/2-bbox[1]), label, font=font, fill=(255,255,255,255))
     return img
 
 groups, filters, made = [], [], []
@@ -91,7 +102,7 @@ for gid, gname, color, items in GROUPS:
     groups.append({"id":gid,"name":gname,"color":color,"borderColor":"#00000000","isExpanded":True})
     for bid, label, pattern, accent in items:
         re.compile(pattern)
-        img = render(label, accent)
+        img = render(label, accent, gid)
         img.save(os.path.join(IMG, bid + '.png'))
         made.append((bid,label,img))
         filters.append({
